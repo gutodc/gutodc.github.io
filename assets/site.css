@@ -337,3 +337,13 @@ a.acard{flex-direction:row;align-items:stretch}
 .grid.g3{gap:14px}
 }
 @media (min-width:1021px){.pgrid.g3o{grid-template-columns:repeat(4,1fr)}.pgrid.g3o .pcard .pp{font-size:25px}}
+
+/* Prints das 5 abas na página da planilha */
+.tabshots{display:grid;gap:28px;margin:4px 0 8px}
+.tabshot{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:auto;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.tabshot img{display:block;width:100%;max-width:none;height:auto;background:#fff}
+.tabshot figcaption{padding:10px 16px 14px;font-size:13.5px;color:var(--mut)}
+@media (max-width:720px){
+  .tabshot{border-radius:14px}
+  .tabshot figcaption{font-size:13px}
+}
