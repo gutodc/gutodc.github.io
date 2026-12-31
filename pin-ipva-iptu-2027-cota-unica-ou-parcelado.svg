@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+  <rect width="1000" height="1500" fill="#0b0e14"/>
+  <rect x="44" y="44" width="912" height="1412" rx="36" fill="#111622" stroke="#242d40" stroke-width="2"/>
+  <rect x="44" y="44" width="912" height="18" fill="#f5c542"/>
+  <rect x="96" y="114" width="440" height="58" rx="29" fill="#f5c542"/>
+  <text x="128" y="151" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="800" fill="#0b0e14">JANEIRO 2027 • GUIA PRÁTICO</text>
+  <text x="96" y="270" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="60" font-weight="800" fill="#ffffff">
+    <tspan x="96" dy="0">IPVA e IPTU 2027:</tspan>
+    <tspan x="96" dy="76">cota única ou</tspan>
+    <tspan x="96" dy="76">parcelado?</tspan>
+  </text>
+  <text x="96" y="490" font-family="Inter, system-ui, sans-serif" font-size="30" fill="#b8c4d9">
+    <tspan x="96" dy="0">Compare as opções e encaixe os impostos</tspan>
+    <tspan x="96" dy="42">no orçamento de janeiro.</tspan>
+  </text>
+  <rect x="96" y="590" width="808" height="500" rx="24" fill="#161d2d" stroke="#2b3752" stroke-width="2"/>
+  <text x="136" y="652" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#f5c542">O que você encontra no guia:</text>
+  <g font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#edf2fa">
+    <circle cx="150" cy="718" r="14" fill="#f5c542"/><path d="M143 718 l5 5 l10 -10" stroke="#0b0e14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="727">Onde consultar valores e vencimentos</text>
+    <circle cx="150" cy="792" r="14" fill="#f5c542"/><path d="M143 792 l5 5 l10 -10" stroke="#0b0e14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="801">Como comparar desconto e parcelamento</text>
+    <circle cx="150" cy="866" r="14" fill="#f5c542"/><path d="M143 866 l5 5 l10 -10" stroke="#0b0e14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="875">Quando vale pagar à vista e quando parcelar</text>
+    <circle cx="150" cy="940" r="14" fill="#f5c542"/><path d="M143 940 l5 5 l10 -10" stroke="#0b0e14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="949">Impostos, material escolar e contas da casa</text>
+    <circle cx="150" cy="1014" r="14" fill="#f5c542"/><path d="M143 1014 l5 5 l10 -10" stroke="#0b0e14" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="1023">Checklist + planilha por R$ 7,90</text>
+  </g>
+  <rect x="96" y="1304" width="808" height="102" rx="22" fill="#f5c542"/>
+  <text x="500" y="1366" text-anchor="middle" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="28" font-weight="800" fill="#0b0e14">Leia grátis em gutodc.github.io/artigos/</text>
+</svg>
